@@ -142,6 +142,16 @@ Type a message and press **Enter**. Then close the app, run it again, and ask it
 | Model name | `main.py` | Chooses which Gemini model replies |
 | System prompt | `main.py` | Sets how the bot behaves |
 
+### 🧠 Model
+
+This project uses Google's Gemini model:
+
+```text
+gemini-3.8-flash
+```
+
+The model name is set when the Gemini client is created in `main.py`. To see the available models and their details, check the [Google AI Studio model docs](https://ai.google.dev/gemini-api/docs/models).
+
 📚 For model details and updates, see the [Gemini API documentation](https://ai.google.dev/gemini-api/docs).
 
 ---
